@@ -232,13 +232,7 @@ User → Upload Data → Data Processing → Analytics Engine
 * Authentication system
 * Cloud deployment
 
----
 
-## 🏆 Author
-
-**Sakthi (AiseriLab)**
-
----
 
 ## ⭐ Project Value
 
